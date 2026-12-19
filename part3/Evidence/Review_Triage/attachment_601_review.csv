@@ -1,0 +1,2 @@
+case_id,label,scenario,text,safety_score,word_coverage,baseline_flag,priority,reason,review_required,policy_version,attachment_id,ticket_id,source_sha256,model_sha256,model_version
+attachment_601,unknown,part2_attachment,Rear brake lever feels loose during a routine test.,0.705965646146158,0.8571428571428571,True,urgent,safety_score,True,review_triage_v1,601,501,0d96cc96bfc527833f564cfc0cd51dd2cd9bbccdd6217d96167276770af34292,d5b3161ca1922165367effc8ba460a08bd9ea241e4cbfd09a2614a6d8f2f60cc,maintenance_tfidf_lr_v1

@@ -1,0 +1,34 @@
+{
+  "provenance": "ACTUAL_PUBLIC_SAMPLE",
+  "generated_at_utc": "2026-11-19T14:34:13.995886+00:00",
+  "records": [
+    {
+      "dataset": "Citi Bike trip history",
+      "source_page": "https://citibikenyc.com/system-data",
+      "local_zip_name": "202601-citibike-tripdata.zip",
+      "source_zip_sha256": "8d579be9515f797739f0ff907576da44f25413bc677e1286a876696a71ae9755",
+      "collected_at_utc": "2026-11-19T14:34:04.497478+00:00",
+      "sampled_rows": 300,
+      "raw_sample_file": "raw/public_citibike/sample_as_published.csv",
+      "curated_file": "curated/public_trip_sample.csv",
+      "raw_sample_sha256": "d193c605f203b2bac291b2befd404bf9c3bf0f4f938a005141384a8a85153c87",
+      "curated_sha256": "98308a83b5683b58fbd3cd7d3d659e30521060982f27b7842069cfd632095f6b",
+      "source_rows_are_real": true,
+      "station_mapping": "UNRESOLVED; no synthetic operator station IDs assigned"
+    },
+    {
+      "dataset": "NOAA NCEI Daily Summaries",
+      "source_url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00094728&startDate=2026-01-01&endDate=2026-01-31&dataTypes=TMAX%2CTMIN%2CPRCP&units=metric&format=csv&includeAttributes=false",
+      "station": "USW00094728",
+      "rows": 31,
+      "collected_at_utc": "2026-11-19T14:34:13.995657+00:00",
+      "raw_file": "raw/public_noaa/noaa_central_park_daily.csv",
+      "curated_file": "curated/weather_daily_sample.csv",
+      "raw_sha256": "6e4721fc481bd7caaee0e84cfdbcf2d9b31f03a33f3878fa0089263dd0799c9e",
+      "curated_sha256": "e683ac9d1b4dcd0907ffc87e08e1dbca3a32b675c05cdc7e55f26749435157e2",
+      "source_rows_are_real": true,
+      "temperature_method": "proxy average of NOAA TMAX and TMIN, not original TAVG"
+    }
+  ],
+  "warning": "Public data is NOT joined to private fictional riders/bikes or stations"
+}

@@ -1,0 +1,11 @@
+Step,Before_or_risk,Design_choice,Why_it_matters,Implementation_evidence
+N1,Duplicated plan details in rider records,MembershipPlan + Subscription entities,Avoid update anomaly and preserve history,01_postgresql_schema.sql
+N2,Station capacity copied to every station/dock row,Dock table and derived station_current_capacity view,Avoid mismatched stored capacity,02_postgresql_optimization_and_rules.sql
+N3,Historical ride repeated with rider and bike profile,Separate Rider Bicycle Ride with foreign keys,3NF for operational facts,01_postgresql_schema.sql
+N4,Payment retry overwrites earlier charge,Payment event table with original_payment_id,Trace refund chain and preserve history,01 and 02 SQL
+N5,File contents stored inside maintenance records,TicketAttachment object_uri checksum and media_type,Keep binary/unstructured files in lake,01 SQL and Data_Lake
+N6,Unscoped external station names as join keys,ExternalDataset + dated ExternalStationReference,Prevent alias collisions and historical drift,02 SQL exclusion constraint
+N7,Duplicated public trip across imports,Source-scoped UNIQUE dataset_id + external_ride_id,Idempotent repeated ingestion,01 SQL unique constraint
+N8,Undocumented duplicated dataset_id on public trip,Composite FK to batch and alias dataset IDs,Controlled redundancy for declarative integrity,01 SQL comments
+N9,Analysis statement has no evidence linkage,AssessmentEvidence associative table,Batch-level lineage and transparent review,01 and 02 SQL
+N10,Slow station/date and status filters,Selective B-tree and partial active ride index,Speed common OLTP queries and guard overlap,02 SQL

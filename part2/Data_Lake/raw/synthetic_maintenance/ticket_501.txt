@@ -1,0 +1,6 @@
+Synthetic maintenance record for a fictional bike-share operator.
+Ticket: 501
+Bicycle: 102
+Observed problem: Rear brake lever feels loose during a routine test.
+Action requested: Inspect cable tension and verify braking before rental.
+No real rider information or actual Citi Bike maintenance records are included.

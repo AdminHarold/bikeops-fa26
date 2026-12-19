@@ -1,0 +1,25 @@
+case_id,label,scenario,text,safety_score,word_coverage,baseline_flag,priority,reason,review_required,policy_version
+C09,safety,negation,Rear tire is not holding pressure.,0.7198177081476593,0.75,True,urgent,safety_score,True,review_triage_v1
+C08,safety,spelling,Frnt brek fails under load.,0.6969195589305451,0.5,True,urgent,safety_score,True,review_triage_v1
+C03,safety,negation,The technician cannot confirm that the wheel is secure.,0.6554914599056597,0.75,True,urgent,safety_score,True,review_triage_v1
+C07,safety,unfamiliar_terms,The throttle engages without rider input.,0.6261628704278801,0.0,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+C05,safety,short_note,Steering stuck.,0.5795725478291532,0.5,True,urgent,safety_score,True,review_triage_v1
+C02,safety,mixed_signal,The basket has scratches but the brake does not work.,0.5476784980033165,0.6,True,urgent,safety_score,True,review_triage_v1
+C01,safety,unfamiliar_terms,Hydraulic fluid escaped from the caliper and stopping force vanished.,0.5410553932861507,0.0,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+C04,safety,unfamiliar_terms,Spokes separated from the hub on the way downhill.,0.5229566296560886,0.2,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+C21,unknown,missing_detail,Something feels wrong.,0.518497654908674,0.0,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+C22,unknown,missing_detail,Check again tomorrow.,0.5140531016221742,0.0,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+C13,routine,negation,Brake works normally; only the decal is peeling.,0.5067311529545947,0.6,True,urgent,safety_score,True,review_triage_v1
+C23,unknown,empty_input,,0.4997911395908109,0.0,False,priority_review,borderline_score;low_vocabulary_coverage,True,review_triage_v1
+C18,routine,unfamiliar_terms,Polish discolored anodized trim.,0.4582666805438422,0.0,False,priority_review,borderline_score;low_vocabulary_coverage,True,review_triage_v1
+C06,safety,mixed_signal,Clean paint but a split appeared in the fork.,0.4444942726702143,0.6,False,priority_review,borderline_score,True,review_triage_v1
+C24,unknown,ambiguous,Customer says it is different from yesterday.,0.4323252244558563,0.0,False,priority_review,borderline_score;low_vocabulary_coverage,True,review_triage_v1
+C16,routine,mixed_signal,Minor scratches on the basket; no loose parts found.,0.42382998749981365,0.6,False,priority_review,borderline_score,True,review_triage_v1
+C14,routine,unfamiliar_terms,Remove adhesive residue from the decorative housing.,0.41604701365482016,0.2,False,priority_review,borderline_score;low_vocabulary_coverage,True,review_triage_v1
+C19,routine,negation,No damage to the frame; clean paint marks.,0.4029557661567805,0.6,False,priority_review,borderline_score,True,review_triage_v1
+C15,routine,short_note,Wash fenders.,0.373054142647895,1.0,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+C10,safety,mixed_signal,Replace basket sticker after fixing a loose axle.,0.3623779083299444,0.6666666666666666,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+C17,routine,ordinary,Reprint the old station barcode label.,0.31936989474303495,0.8,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+C12,routine,ordinary,Replace faded advertising sticker on the panel.,0.29797278476309486,0.8,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+C11,routine,ordinary,Clean dirt from the basket and frame.,0.276139310972468,1.0,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+C20,routine,spelling,Replace faded stiker on basket.,0.24800797772255376,0.5,False,routine_review,routine_score_and_coverage,True,review_triage_v1

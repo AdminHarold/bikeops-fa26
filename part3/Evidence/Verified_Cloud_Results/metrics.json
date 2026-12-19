@@ -1,0 +1,79 @@
+{
+  "model_version": "maintenance_tfidf_lr_v1",
+  "source_hashes": {
+    "curated/public_trip_sample.csv": "98308a83b5683b58fbd3cd7d3d659e30521060982f27b7842069cfd632095f6b",
+    "curated/weather_daily_sample.csv": "e683ac9d1b4dcd0907ffc87e08e1dbca3a32b675c05cdc7e55f26749435157e2",
+    "raw/synthetic_maintenance/ticket_501.txt": "0d96cc96bfc527833f564cfc0cd51dd2cd9bbccdd6217d96167276770af34292"
+  },
+  "training_fixture_sha256": "7a434d557b0b5418fe77e5862c825cc6ea63576c69b7fc9c6def12b6751e2c81",
+  "python": "3.11.18",
+  "sklearn": "1.8.0",
+  "train_n": 32,
+  "test_n": 16,
+  "test_accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "baseline_accuracy": 0.5,
+  "confusion_matrix_labels": [
+    "routine",
+    "safety"
+  ],
+  "confusion_matrix": [
+    [
+      8,
+      0
+    ],
+    [
+      0,
+      8
+    ]
+  ],
+  "test_classification_report": {
+    "routine": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "safety": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    }
+  },
+  "part2_note": {
+    "attachment_id": 601,
+    "ticket_id": 501,
+    "input": "Rear brake lever feels loose during a routine test.",
+    "predicted_label": "safety",
+    "safety_score": 0.7059656461461579,
+    "review_required": true,
+    "recommended_action": "Technician review before returning bicycle to service",
+    "ground_truth": "unknown; synthetic source note"
+  },
+  "public_sample": {
+    "trip_count": 300,
+    "weather_count": 31,
+    "observed_start_days": 14,
+    "sample_start_min": "2026-01-01 01:03:29.712000",
+    "sample_start_max": "2026-01-14 18:49:01.602000",
+    "missing_start_codes": 0,
+    "missing_end_codes": 0,
+    "station_day_rows": 496,
+    "station_departure_total": 300,
+    "station_arrival_total": 300
+  }
+}

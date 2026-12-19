@@ -1,0 +1,210 @@
+<svg width="711" height="710" viewBox="0 0 533.25 532.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="translate(11.266727451840154,515.5784853256986) scale(0.5216077431880829)">
+<title>BikeShareER</title>
+<polygon fill="white" stroke="none" points="-21.6,21.6 -21.6,-977.6 1000.72,-977.6 1000.72,21.6 -21.6,21.6"/>
+<!-- Station -->
+<g id="node1" class="node">
+<title>Rider</title>
+<polygon fill="none" stroke="black" points="309.2,-556.48 183.83,-556.48 183.83,-453.52 309.2,-453.52 309.2,-556.48"/>
+<text text-anchor="middle" x="246.52" y="-536.5" font-family="Helvetica,sans-Serif" font-size="15.00">Rider</text>
+<text text-anchor="middle" x="246.52" y="-518.5" font-family="Helvetica,sans-Serif" font-size="15.00">rider_id (ID)</text>
+<text text-anchor="middle" x="246.52" y="-500.5" font-family="Helvetica,sans-Serif" font-size="15.00">display_name</text>
+<text text-anchor="middle" x="246.52" y="-482.5" font-family="Helvetica,sans-Serif" font-size="15.00">email</text>
+<text text-anchor="middle" x="246.52" y="-464.5" font-family="Helvetica,sans-Serif" font-size="15.00">account_status</text>
+</g>
+<!-- ExternalStationReference -->
+<g id="node3" class="node">
+<title>Subscription</title>
+<polygon fill="none" stroke="black" points="232.36,-338.72 78.67,-338.72 78.67,-235.76 232.36,-235.76 232.36,-338.72"/>
+<text text-anchor="middle" x="155.52" y="-318.74" font-family="Helvetica,sans-Serif" font-size="15.00">Subscription</text>
+<text text-anchor="middle" x="155.52" y="-300.74" font-family="Helvetica,sans-Serif" font-size="15.00">subscription_id (ID)</text>
+<text text-anchor="middle" x="155.52" y="-282.74" font-family="Helvetica,sans-Serif" font-size="15.00">started_at</text>
+<text text-anchor="middle" x="155.52" y="-264.74" font-family="Helvetica,sans-Serif" font-size="15.00">ended_at [optional]</text>
+<text text-anchor="middle" x="155.52" y="-246.74" font-family="Helvetica,sans-Serif" font-size="15.00">status</text>
+</g>
+<!-- Station&#45;&#45;ExternalStationReference -->
+<g id="edge1" class="edge">
+<title>Rider--Subscription</title>
+<path fill="none" stroke="black" d="M225.07,-453.14C210.56,-418.76 191.49,-373.52 176.98,-339.13"/>
+<text text-anchor="middle" x="230.51" y="-408.72" font-family="Helvetica,sans-Serif" font-size="12.00">holds</text>
+<text text-anchor="middle" x="230.51" y="-394.32" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- DemandAssessment -->
+<g id="node7" class="node">
+<title>Ride</title>
+<polygon fill="none" stroke="black" points="498.56,-338.72 346.47,-338.72 346.47,-235.76 498.56,-235.76 498.56,-338.72"/>
+<text text-anchor="middle" x="422.52" y="-318.74" font-family="Helvetica,sans-Serif" font-size="15.00">Ride</text>
+<text text-anchor="middle" x="422.52" y="-300.74" font-family="Helvetica,sans-Serif" font-size="15.00">ride_id (ID)</text>
+<text text-anchor="middle" x="422.52" y="-282.74" font-family="Helvetica,sans-Serif" font-size="15.00">started_at</text>
+<text text-anchor="middle" x="422.52" y="-264.74" font-family="Helvetica,sans-Serif" font-size="15.00">ended_at [optional]</text>
+<text text-anchor="middle" x="422.52" y="-246.74" font-family="Helvetica,sans-Serif" font-size="15.00">status</text>
+</g>
+<!-- Station&#45;&#45;DemandAssessment -->
+<g id="edge3" class="edge">
+<title>Rider--Ride</title>
+<path fill="none" stroke="black" d="M282,-453.32C303.12,-423.16 325.84,-390.72 325.84,-390.72 325.84,-390.72 350.2,-364.9 374.46,-339.18"/>
+<text text-anchor="middle" x="347.18" y="-408.72" font-family="Helvetica,sans-Serif" font-size="12.00">takes</text>
+<text text-anchor="middle" x="347.18" y="-394.32" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- ExternalDataset -->
+<g id="node2" class="node">
+<title>MembershipPlan</title>
+<polygon fill="none" stroke="black" points="137.03,-556.48 0,-556.48 0,-453.52 137.03,-453.52 137.03,-556.48"/>
+<text text-anchor="middle" x="68.52" y="-536.5" font-family="Helvetica,sans-Serif" font-size="15.00">MembershipPlan</text>
+<text text-anchor="middle" x="68.52" y="-518.5" font-family="Helvetica,sans-Serif" font-size="15.00">plan_id (ID)</text>
+<text text-anchor="middle" x="68.52" y="-500.5" font-family="Helvetica,sans-Serif" font-size="15.00">plan_name</text>
+<text text-anchor="middle" x="68.52" y="-482.5" font-family="Helvetica,sans-Serif" font-size="15.00">billing_period</text>
+<text text-anchor="middle" x="68.52" y="-464.5" font-family="Helvetica,sans-Serif" font-size="15.00">advertised_fee</text>
+</g>
+<!-- IngestionBatch -->
+<g id="edge2" class="edge">
+<title>MembershipPlan--Subscription</title>
+<path fill="none" stroke="black" d="M73.28,-453.32C76.11,-423.16 79.16,-390.72 79.16,-390.72 79.16,-390.72 98.4,-364.9 117.56,-339.18"/>
+<text text-anchor="middle" x="104.84" y="-408.72" font-family="Helvetica,sans-Serif" font-size="12.00">describes</text>
+<text text-anchor="middle" x="104.84" y="-394.32" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- ExternalDataset&#45;&#45;IngestionBatch -->
+<g id="node4" class="node">
+<title>Station</title>
+<polygon fill="none" stroke="black" points="599.44,-956 481.59,-956 481.59,-835.04 599.44,-835.04 599.44,-956"/>
+<text text-anchor="middle" x="540.52" y="-936.02" font-family="Helvetica,sans-Serif" font-size="15.00">Station</text>
+<text text-anchor="middle" x="540.52" y="-918.02" font-family="Helvetica,sans-Serif" font-size="15.00">station_id (ID)</text>
+<text text-anchor="middle" x="540.52" y="-900.02" font-family="Helvetica,sans-Serif" font-size="15.00">display_name</text>
+<text text-anchor="middle" x="540.52" y="-882.02" font-family="Helvetica,sans-Serif" font-size="15.00">latitude</text>
+<text text-anchor="middle" x="540.52" y="-864.02" font-family="Helvetica,sans-Serif" font-size="15.00">longitude</text>
+<text text-anchor="middle" x="540.52" y="-846.02" font-family="Helvetica,sans-Serif" font-size="15.00">status</text>
+</g>
+<!-- ExternalDataset&#45;&#45;ExternalStationReference -->
+<g id="node5" class="node">
+<title>Dock</title>
+<polygon fill="none" stroke="black" points="614.05,-738.24 466.98,-738.24 466.98,-653.28 614.05,-653.28 614.05,-738.24"/>
+<text text-anchor="middle" x="540.52" y="-718.26" font-family="Helvetica,sans-Serif" font-size="15.00">Dock</text>
+<text text-anchor="middle" x="540.52" y="-700.26" font-family="Helvetica,sans-Serif" font-size="15.00">dock_id (ID)</text>
+<text text-anchor="middle" x="540.52" y="-682.26" font-family="Helvetica,sans-Serif" font-size="15.00">slot_number</text>
+<text text-anchor="middle" x="540.52" y="-664.26" font-family="Helvetica,sans-Serif" font-size="15.00">operational_status</text>
+</g>
+<!-- PublicTripObservation -->
+<g id="edge5" class="edge">
+<title>Station--Dock</title>
+<path fill="none" stroke="black" d="M540.52,-834.65C540.52,-803.61 540.52,-766.47 540.52,-738.56"/>
+<text text-anchor="middle" x="562.86" y="-790.24" font-family="Helvetica,sans-Serif" font-size="12.00">contains</text>
+<text text-anchor="middle" x="562.86" y="-775.84" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- IngestionBatch&#45;&#45;PublicTripObservation -->
+<g id="node6" class="node">
+<title>Bicycle</title>
+<polygon fill="none" stroke="black" points="791.05,-547.48 643.98,-547.48 643.98,-462.52 791.05,-462.52 791.05,-547.48"/>
+<text text-anchor="middle" x="717.52" y="-527.5" font-family="Helvetica,sans-Serif" font-size="15.00">Bicycle</text>
+<text text-anchor="middle" x="717.52" y="-509.5" font-family="Helvetica,sans-Serif" font-size="15.00">bicycle_id (ID)</text>
+<text text-anchor="middle" x="717.52" y="-491.5" font-family="Helvetica,sans-Serif" font-size="15.00">bicycle_type</text>
+<text text-anchor="middle" x="717.52" y="-473.5" font-family="Helvetica,sans-Serif" font-size="15.00">operational_status</text>
+</g>
+<!-- WeatherObservation -->
+<g id="edge6" class="edge">
+<title>Dock--Bicycle</title>
+<path fill="none" stroke="black" d="M579.8,-652.87C609.13,-621.59 649.04,-579.03 678.34,-547.77"/>
+<text text-anchor="middle" x="673.34" y="-608.48" font-family="Helvetica,sans-Serif" font-size="12.00">currently holds</text>
+<text text-anchor="middle" x="673.34" y="-594.08" font-family="Helvetica,sans-Serif" font-size="12.00">(0..1 : 0..1)</text>
+</g>
+<!-- IngestionBatch&#45;&#45;WeatherObservation -->
+<g id="edge7" class="edge">
+<title>Dock--Ride</title>
+<path fill="none" stroke="black" d="M510.04,-652.9C480.4,-612.2 439.84,-556.48 439.84,-556.48 439.84,-556.48 430.82,-416.77 425.79,-339.01"/>
+<text text-anchor="middle" x="461.18" y="-508.6" font-family="Helvetica,sans-Serif" font-size="12.00">starts</text>
+<text text-anchor="middle" x="461.18" y="-494.2" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- AssessmentEvidence -->
+<g id="edge8" class="edge">
+<title>Dock--Ride</title>
+<path fill="none" stroke="black" d="M531.69,-653.01C517.09,-583.97 489.52,-453.52 489.52,-453.52 489.52,-453.52 465.52,-390.72 465.52,-390.72 465.52,-390.72 454.68,-364.9 443.89,-339.18"/>
+<text text-anchor="middle" x="538.79" y="-508.6" font-family="Helvetica,sans-Serif" font-size="12.00">ends</text>
+<text text-anchor="middle" x="538.79" y="-494.2" font-family="Helvetica,sans-Serif" font-size="12.00">(0..1 : 0..*)</text>
+</g>
+<!-- IngestionBatch&#45;&#45;AssessmentEvidence -->
+<g id="edge4" class="edge">
+<title>Bicycle--Ride</title>
+<path fill="none" stroke="black" d="M665.04,-462.14C624.59,-429.87 575.52,-390.72 575.52,-390.72 575.52,-390.72 536.97,-364.9 498.57,-339.18"/>
+<text text-anchor="middle" x="631.51" y="-408.72" font-family="Helvetica,sans-Serif" font-size="12.00">used for</text>
+<text text-anchor="middle" x="631.51" y="-394.32" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- ExternalStationReference&#45;&#45;PublicTripObservation -->
+<g id="node10" class="node">
+<title>MaintenanceTicket</title>
+<polygon fill="none" stroke="black" points="909.38,-356.72 755.65,-356.72 755.65,-217.76 909.38,-217.76 909.38,-356.72"/>
+<text text-anchor="middle" x="832.52" y="-336.74" font-family="Helvetica,sans-Serif" font-size="15.00">MaintenanceTicket</text>
+<text text-anchor="middle" x="832.52" y="-318.74" font-family="Helvetica,sans-Serif" font-size="15.00">ticket_id (ID)</text>
+<text text-anchor="middle" x="832.52" y="-300.74" font-family="Helvetica,sans-Serif" font-size="15.00">opened_at</text>
+<text text-anchor="middle" x="832.52" y="-282.74" font-family="Helvetica,sans-Serif" font-size="15.00">closed_at [optional]</text>
+<text text-anchor="middle" x="832.52" y="-264.74" font-family="Helvetica,sans-Serif" font-size="15.00">fault_type</text>
+<text text-anchor="middle" x="832.52" y="-246.74" font-family="Helvetica,sans-Serif" font-size="15.00">status</text>
+<text text-anchor="middle" x="832.52" y="-228.74" font-family="Helvetica,sans-Serif" font-size="15.00">description</text>
+</g>
+<!-- ExternalStationReference&#45;&#45;PublicTripObservation -->
+<g id="edge11" class="edge">
+<title>Bicycle--MaintenanceTicket</title>
+<path fill="none" stroke="black" d="M739.83,-462.14C755.7,-432.36 777.38,-391.68 795.79,-357.15"/>
+<text text-anchor="middle" x="805.7" y="-408.72" font-family="Helvetica,sans-Serif" font-size="12.00">reported on</text>
+<text text-anchor="middle" x="805.7" y="-394.32" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- DemandAssessment&#45;&#45;AssessmentEvidence -->
+<g id="node8" class="node">
+<title>Payment</title>
+<polygon fill="none" stroke="black" points="488.11,-120.96 356.92,-120.96 356.92,0 488.11,0 488.11,-120.96"/>
+<text text-anchor="middle" x="422.52" y="-100.98" font-family="Helvetica,sans-Serif" font-size="15.00">Payment</text>
+<text text-anchor="middle" x="422.52" y="-82.98" font-family="Helvetica,sans-Serif" font-size="15.00">payment_id (ID)</text>
+<text text-anchor="middle" x="422.52" y="-64.98" font-family="Helvetica,sans-Serif" font-size="15.00">amount</text>
+<text text-anchor="middle" x="422.52" y="-46.98" font-family="Helvetica,sans-Serif" font-size="15.00">payment_kind</text>
+<text text-anchor="middle" x="422.52" y="-28.98" font-family="Helvetica,sans-Serif" font-size="15.00">status</text>
+<text text-anchor="middle" x="422.52" y="-10.98" font-family="Helvetica,sans-Serif" font-size="15.00">processed_at</text>
+</g>
+<!-- RebalancingRecommendation -->
+<g id="edge9" class="edge">
+<title>Ride--Payment</title>
+<path fill="none" stroke="black" d="M422.52,-235.52C422.52,-201.6 422.52,-156.82 422.52,-121.18"/>
+<text text-anchor="middle" x="444.53" y="-172.96" font-family="Helvetica,sans-Serif" font-size="12.00">billed by</text>
+<text text-anchor="middle" x="444.53" y="-158.56" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- DemandAssessment&#45;&#45;RebalancingRecommendation -->
+<g id="edge10" class="edge">
+<title>Payment--Payment</title>
+<path fill="none" stroke="black" d="M488.44,-80.82C513.92,-81.72 535.11,-74.94 535.11,-60.48 535.11,-46.02 513.92,-39.24 488.44,-40.14"/>
+<text text-anchor="middle" x="570.12" y="-71.28" font-family="Helvetica,sans-Serif" font-size="12.00">refund of</text>
+<text text-anchor="middle" x="570.12" y="-56.88" font-family="Helvetica,sans-Serif" font-size="12.00">(0..1 original)</text>
+<text text-anchor="middle" x="570.12" y="-42.48" font-family="Helvetica,sans-Serif" font-size="12.00">(0..* refunds)</text>
+</g>
+<!-- DemandAssessment&#45;&#45;RebalancingRecommendation -->
+<g id="node9" class="node">
+<title>Technician</title>
+<polygon fill="none" stroke="black" points="979.12,-547.48 837.92,-547.48 837.92,-462.52 979.12,-462.52 979.12,-547.48"/>
+<text text-anchor="middle" x="908.52" y="-527.5" font-family="Helvetica,sans-Serif" font-size="15.00">Technician</text>
+<text text-anchor="middle" x="908.52" y="-509.5" font-family="Helvetica,sans-Serif" font-size="15.00">technician_id (ID)</text>
+<text text-anchor="middle" x="908.52" y="-491.5" font-family="Helvetica,sans-Serif" font-size="15.00">display_name</text>
+<text text-anchor="middle" x="908.52" y="-473.5" font-family="Helvetica,sans-Serif" font-size="15.00">active_status</text>
+</g>
+<!-- Technician&#45;&#45;MaintenanceTicket -->
+<g id="edge12" class="edge">
+<title>Technician--MaintenanceTicket</title>
+<path fill="none" stroke="black" d="M893.77,-462.14C883.28,-432.36 868.95,-391.68 856.79,-357.15"/>
+<text text-anchor="middle" x="908.01" y="-408.72" font-family="Helvetica,sans-Serif" font-size="12.00">assigned to</text>
+<text text-anchor="middle" x="908.01" y="-394.32" font-family="Helvetica,sans-Serif" font-size="12.00">(0..1 : 0..*)</text>
+</g>
+<!-- TicketAttachment -->
+<g id="node11" class="node">
+<title>TicketAttachment</title>
+<polygon fill="none" stroke="black" points="906.45,-120.96 758.58,-120.96 758.58,0 906.45,0 906.45,-120.96"/>
+<text text-anchor="middle" x="832.52" y="-100.98" font-family="Helvetica,sans-Serif" font-size="15.00">TicketAttachment</text>
+<text text-anchor="middle" x="832.52" y="-82.98" font-family="Helvetica,sans-Serif" font-size="15.00">attachment_id (ID)</text>
+<text text-anchor="middle" x="832.52" y="-64.98" font-family="Helvetica,sans-Serif" font-size="15.00">object_uri</text>
+<text text-anchor="middle" x="832.52" y="-46.98" font-family="Helvetica,sans-Serif" font-size="15.00">media_type</text>
+<text text-anchor="middle" x="832.52" y="-28.98" font-family="Helvetica,sans-Serif" font-size="15.00">checksum</text>
+<text text-anchor="middle" x="832.52" y="-10.98" font-family="Helvetica,sans-Serif" font-size="15.00">captured_at</text>
+</g>
+<!-- MaintenanceTicket&#45;&#45;TicketAttachment -->
+<g id="edge13" class="edge">
+<title>MaintenanceTicket--TicketAttachment</title>
+<path fill="none" stroke="black" d="M832.52,-217.28C832.52,-186.57 832.52,-150.74 832.52,-121.19"/>
+<text text-anchor="middle" x="867.21" y="-172.96" font-family="Helvetica,sans-Serif" font-size="12.00">supported by</text>
+<text text-anchor="middle" x="867.21" y="-158.56" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+</g>
+</svg>

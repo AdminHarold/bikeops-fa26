@@ -1,0 +1,20 @@
+Part_I_entity,PostgreSQL_table,Primary_key,Foreign_keys,Normalization_note
+Rider,rider,rider_id,,Email stored once per rider; case-insensitive unique index
+MembershipPlan,membership_plan,plan_id,,Pricing catalog separate from subscriptions
+Subscription,subscription,subscription_id,rider_id;plan_id,Temporal rider-to-plan association
+Station,station,station_id,,Station capacity derived from dock rows
+Dock,dock,dock_id,station_id,Unique slot per station
+Bicycle,bicycle,bicycle_id,current_dock_id,Current location stored as nullable dock ID only
+Ride,ride,ride_id,rider_id;bicycle_id;start_dock_id;end_dock_id,Roles for start and end independent
+Payment,payment,payment_id,ride_id;original_payment_id,Separate charge/refund events; self-reference
+Technician,technician,technician_id,,Technician name stored once
+MaintenanceTicket,maintenance_ticket,ticket_id,bicycle_id;technician_id,Ticket separated from binary/text attachments
+TicketAttachment,ticket_attachment,attachment_id,ticket_id,External object URI + checksum instead of in-database BLOB
+ExternalDataset,external_dataset,dataset_id,,Dataset-level provenance and usage metadata
+IngestionBatch,ingestion_batch,batch_id,dataset_id,Immutable import record with separate mutable validation status
+ExternalStationReference,external_station_reference,reference_id,dataset_id;station_id,Time-bounded provider-qualified mapping
+PublicTripObservation,public_trip_observation,observation_id,batch_id;dataset_id;origin_reference_id;destination_reference_id,Intentional dataset_id duplicate for composite FK and scoped UNIQUE
+WeatherObservation,weather_observation,weather_id,batch_id,Explicit fixed units C and mm; date/site uniqueness
+DemandAssessment,demand_assessment,assessment_id,station_id,Distinct station/day/method facts; no actual prediction required
+AssessmentEvidence,assessment_evidence,evidence_id,assessment_id;batch_id,One evidence row links exactly one batch and one assessment
+RebalancingRecommendation,rebalancing_recommendation,recommendation_id,source_assessment_id;target_assessment_id,Two role-specific FK for source and destination

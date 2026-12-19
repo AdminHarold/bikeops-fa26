@@ -1,0 +1,49 @@
+note_id,split,label,text
+T01,train,safety,Front brake does not stop the wheel during test.
+T02,train,safety,Rear brake cable snapped while technician was checking it.
+T03,train,safety,Handlebar turns independently of front wheel.
+T04,train,safety,Front tire has a deep cut and exposed casing.
+T05,train,safety,Wheel axle is loose and wheel moves sideways.
+T06,train,safety,Crank arm is loose and may detach under load.
+T07,train,safety,Braking power suddenly drops when lever is pulled.
+T08,train,safety,Frame shows a crack near the head tube.
+T09,train,safety,Steering assembly slips when pressure is applied.
+T10,train,safety,Rear brake lever pulls all the way to handlebar.
+T11,train,safety,Tire loses pressure immediately after inflation.
+T12,train,safety,Pedal spindle is fractured and pedal wobbles badly.
+T13,train,safety,Seat post clamp fails and saddle drops while riding.
+T14,train,safety,Electric battery is swollen and hot to touch.
+T15,train,safety,Chain jams and locks rear wheel under load.
+T16,train,safety,Front fork has visible bending after impact.
+T17,train,routine,Reflective sticker has faded and needs replacement.
+T18,train,routine,Basket paint is scratched but basket remains secure.
+T19,train,routine,Please clean mud from fenders and frame.
+T20,train,routine,Membership information decal is peeling off.
+T21,train,routine,Surface rust on basket finish needs cosmetic cleaning.
+T22,train,routine,Bike has dust on frame after storage.
+T23,train,routine,Station identification label is hard to read.
+T24,train,routine,Advertising panel needs replacement at next service.
+T25,train,routine,Minor cosmetic scuffs on plastic chain cover.
+T26,train,routine,Old barcode sticker needs updating.
+T27,train,routine,Schedule routine cleaning after rainy weather.
+T28,train,routine,Saddle cover has a small stain but is intact.
+T29,train,routine,Paint discoloration observed on intact fender.
+T30,train,routine,Basket label is missing and should be reprinted.
+T31,train,routine,Remove old promotional sticker from frame.
+T32,train,routine,Wash dried road dirt from wheel rims.
+E01,test,safety,Brake lever feels soft and bicycle cannot slow properly.
+E02,test,safety,Handlebar clamp allows unexpected steering movement.
+E03,test,safety,Cracked frame weld found during inspection.
+E04,test,safety,Rear tire has bulge and could burst on road.
+E05,test,safety,Battery case has become hot and deformed.
+E06,test,safety,Wheel comes loose during a spin check.
+E07,test,safety,Rider reports loss of braking on descent.
+E08,test,safety,Pedal separates from crank when pushed.
+E09,test,routine,Replace worn station logo sticker during scheduled service.
+E10,test,routine,Cosmetic scratches found on otherwise secure basket.
+E11,test,routine,Bicycle needs washing after road spray.
+E12,test,routine,Faded serial number label should be reprinted.
+E13,test,routine,Frame paint looks dull but no physical damage observed.
+E14,test,routine,Remove residue from advertising decal.
+E15,test,routine,Saddle surface has dirt and requires cleaning.
+E16,test,routine,Replace discolored decorative panel.

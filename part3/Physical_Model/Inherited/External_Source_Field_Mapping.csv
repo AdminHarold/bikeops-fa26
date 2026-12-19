@@ -1,0 +1,12 @@
+External_source_field,Curated_field,Logical_destination,Rule
+Citi Bike ride_id,external_ride_id,public_trip_observation.external_ride_id,Source-scoped unique; NEVER internal ride_id
+Citi Bike started_at,started_at,public_trip_observation.started_at,Parse as timestamp with explicit timezone policy
+Citi Bike ended_at,ended_at,public_trip_observation.ended_at,May be missing; validated against start
+Citi Bike start_station_id,raw_start_code,public_trip_observation.raw_start_code,Keep raw code even if alias unmatched
+Citi Bike end_station_id,raw_end_code,public_trip_observation.raw_end_code,Keep raw code even if alias unmatched
+NOAA DATE,observation_date,weather_observation.observation_date,Join by day only for regional context
+NOAA STATION,weather_site,weather_observation.weather_site,Retain NOAA site ID
+NOAA PRCP,precipitation_mm,weather_observation.precipitation,Metric mm from NCEI request
+NOAA TMAX/TMIN,mean_temperature_c,weather_observation.mean_temperature,Proxy average = (TMAX+TMIN)/2 C; not observed TAVG
+Maintenance TXT,object_uri,ticket_attachment.object_uri,Private blob URI or local lake URI
+Maintenance TXT,sha256,ticket_attachment.checksum,SHA256 of exact file bytes for integrity

@@ -1,0 +1,15 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+experiment_name: bike-share-part3
+code: ..
+command: >-
+  python ML/run.py --lake Data_Lake --out ${{outputs.results}}
+outputs:
+  results:
+    type: uri_folder
+    mode: rw_mount
+environment:
+  image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:latest
+  conda_file: conda.yml
+compute: azureml:bike-p3-cpu
+identity:
+  type: managed

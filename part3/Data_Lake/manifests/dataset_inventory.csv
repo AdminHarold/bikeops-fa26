@@ -1,0 +1,6 @@
+dataset,provider,url,kind,status,role
+simulated_trip_history,SYNTHETIC_DEMO,demo://trips,structured,synthetic_demo_included,SQL and lineage test only
+simulated_weather_daily,SYNTHETIC_DEMO,demo://weather,structured,synthetic_demo_included,SQL and lineage test only
+synthetic_maintenance_note,SYNTHETIC_DEMO,raw/synthetic_maintenance/ticket_501.txt,unstructured,synthetic_demo_included,external file referenced by TicketAttachment
+Citi Bike Trip Histories,Citi Bike,https://citibikenyc.com/system-data,structured,real_sample_collected_and_validated,external ridership evidence
+NOAA Daily Summaries,NOAA NCEI,https://www.ncei.noaa.gov/access/services/data/v1,structured,real_sample_collected_and_validated,weather evidence with units

@@ -1,0 +1,102 @@
+{
+  "backend": "SQLite test fixture",
+  "queue": [
+    {
+      "attachment_id": 601,
+      "ticket_id": 501,
+      "observed_text": "Rear brake lever feels loose during a routine test.",
+      "current_prediction_id": 4,
+      "coverage": 0.85714286,
+      "priority_rank": 0,
+      "reason": "safety_score",
+      "predicted_label": "safety",
+      "safety_score": 0.72610532,
+      "model_version": "maintenance_tfidf_lr_364e2790409e91bbd0cb324b",
+      "checksum": "0d96cc96bfc527833f564cfc0cd51dd2cd9bbccdd6217d96167276770af34292"
+    },
+    {
+      "attachment_id": 603,
+      "ticket_id": 501,
+      "observed_text": "The basket decal has a small cosmetic scratch; basket is secure.",
+      "current_prediction_id": 5,
+      "coverage": 0.85714286,
+      "priority_rank": 2,
+      "reason": "routine_score_and_coverage",
+      "predicted_label": "routine",
+      "safety_score": 0.27570082,
+      "model_version": "maintenance_tfidf_lr_364e2790409e91bbd0cb324b",
+      "checksum": "768f7fb20a5d5eb5a22aef96d0815de660071841449d498dbc5cd818c5e125e1"
+    }
+  ],
+  "models": [
+    {
+      "version": "maintenance_tfidf_lr_364e2790409e91bbd0cb324b",
+      "state": "active",
+      "training_hash": "364e2790409e91bbd0cb324b72053db67e022d56b26db9a3ec98ebc430223651",
+      "artifact_hash": "ee5320a2a2eb6be34e5a076809ab1cb0f7462e60ef3ea62ab9751bc29a9e8900",
+      "added": 1,
+      "conflicts_excluded": 0,
+      "train_n": 33,
+      "test_n": 16,
+      "balanced_accuracy": 1.0,
+      "safety_recall": 1.0,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "gate": "passed",
+      "incumbent": "maintenance_tfidf_lr_v1"
+    },
+    {
+      "version": "maintenance_tfidf_lr_v1",
+      "state": "retired",
+      "training_hash": "3c4c1393e31291a5a90dac9a3984c6340551b60e66bfcbfb09d26894a98c7eb4",
+      "artifact_hash": "d5b3161ca1922165367effc8ba460a08bd9ea241e4cbfd09a2614a6d8f2f60cc",
+      "added": 0,
+      "conflicts_excluded": 0,
+      "train_n": 32,
+      "test_n": 16,
+      "balanced_accuracy": 1.0,
+      "safety_recall": 1.0,
+      "confusion_matrix": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "gate": "inherited"
+    }
+  ],
+  "reviews": [
+    {
+      "attachment_id": 602,
+      "prediction_id": 2,
+      "technician_id": 401,
+      "label": "safety",
+      "rationale": "Synthetic inspection confirms that braking does not stop the wheel.",
+      "review_status": "confirmed"
+    }
+  ],
+  "tickets": [
+    {
+      "ticket_id": 501,
+      "description": "Brake lever inspection required"
+    }
+  ],
+  "technicians": [
+    {
+      "technician_id": 401,
+      "display_name": "Demo Technician"
+    }
+  ]
+}

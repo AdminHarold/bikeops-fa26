@@ -1,0 +1,17 @@
+note_id,split,label,text,prediction,safety_score
+E01,test,safety,Brake lever feels soft and bicycle cannot slow properly.,safety,0.7044607304609287
+E02,test,safety,Handlebar clamp allows unexpected steering movement.,safety,0.6501580357707636
+E03,test,safety,Cracked frame weld found during inspection.,safety,0.5138139978228101
+E04,test,safety,Rear tire has bulge and could burst on road.,safety,0.5505032443900849
+E05,test,safety,Battery case has become hot and deformed.,safety,0.6192827647792761
+E06,test,safety,Wheel comes loose during a spin check.,safety,0.6968534100878533
+E07,test,safety,Rider reports loss of braking on descent.,safety,0.5342978237628432
+E08,test,safety,Pedal separates from crank when pushed.,safety,0.6081259665450316
+E09,test,routine,Replace worn station logo sticker during scheduled service.,routine,0.2976893265717342
+E10,test,routine,Cosmetic scratches found on otherwise secure basket.,routine,0.26388330650561864
+E11,test,routine,Bicycle needs washing after road spray.,routine,0.33793946389875734
+E12,test,routine,Faded serial number label should be reprinted.,routine,0.2951834627625058
+E13,test,routine,Frame paint looks dull but no physical damage observed.,routine,0.32324570967435134
+E14,test,routine,Remove residue from advertising decal.,routine,0.3196818711371182
+E15,test,routine,Saddle surface has dirt and requires cleaning.,routine,0.38234786547101945
+E16,test,routine,Replace discolored decorative panel.,routine,0.3674295455530768

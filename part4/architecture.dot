@@ -1,0 +1,10 @@
+digraph RA {
+ graph [rankdir=TB,bgcolor="white",pad="0.16",nodesep="0.28",ranksep="0.34",fontname="Arial",fontsize=11];
+ node [shape=box,style="rounded,filled",fontname="Arial",fontsize=11,color="#547983",fillcolor="#eaf3f4",margin="0.16,0.09"];
+ edge [fontname="Arial",fontsize=9,color="#536e75",arrowsize=.65];
+ subgraph cluster_b {label="BUSINESS | people and accountability";color="#91b4bc"; operator[label="Operator\nregister observed problem"]; technician[label="Technician\ninspect and label"]; manager[label="Steward / analytics owner\nreview quality and gate"]; {rank=same;operator;technician;manager}}
+ subgraph cluster_a {label="APPLICATION | workflow and orchestration";color="#91b4bc"; web[label="FastAPI maintenance desk\nintake / queue / review"]; worker[label="5-second scheduler\nfingerprint → fit → quality gate"]; {rank=same;web;worker}}
+ subgraph cluster_d {label="DIKW | authoritative data and lineage";color="#91b4bc"; raw[label="DATA\nRaw bytes + source SHA-256\nPart II Azure lake (historical)"]; ods[label="INFORMATION\nPostgreSQL ODS / validated attachments\nSQLAlchemy transactions"]; model[label="KNOWLEDGE\nTF-IDF + logistic regression\nversioned registry / priority"]; decision[label="WISDOM\nTechnician review + reason\nno automated release"]; raw->ods->model->decision; }
+ subgraph cluster_i {label="INFRASTRUCTURE | deployment, protection, recovery";color="#91b4bc"; pg[label="PostgreSQL 16 / Docker\nlocal loopback; backup & restore"]; py[label="Python / isolated environment\nPart III Azure ML retained separately"]; {rank=same;pg;py}}
+ operator->web; technician->web; manager->worker; web->raw; web->ods; worker->model; decision->worker [label="reviewed labels only",constraint=false]; ods->pg; model->py;
+}

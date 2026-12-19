@@ -1,0 +1,14 @@
+{
+  "part1": {
+    "archive_name": "liu_p1_su26.zip",
+    "sha256": "d6361d810b3af01674f6a81e921c462b82fb6063295c00f4ca813bcf2c446b06"
+  },
+  "part2": {
+    "archive_name": "liu_p2_su26.zip",
+    "sha256": "5131c2909de19c3111947034a9237935baa79f7ebe3fd6f800651ea38d8fde38"
+  },
+  "part3": {
+    "archive_name": "liu_p3_su26.zip",
+    "sha256": "2a89a9d48b9df6328cd1b44cd597f1a704b42aa930b6f845b0d2bb45ef661d6e"
+  }
+}

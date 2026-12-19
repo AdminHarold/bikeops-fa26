@@ -1,0 +1,17 @@
+case_id,label,scenario,text,safety_score,word_coverage,baseline_flag,priority,reason,review_required,policy_version
+E01,safety,original_heldout,Brake lever feels soft and bicycle cannot slow properly.,0.7044607304609287,0.2857142857142857,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+E02,safety,original_heldout,Handlebar clamp allows unexpected steering movement.,0.6501580357707635,0.5,True,urgent,safety_score,True,review_triage_v1
+E03,safety,original_heldout,Cracked frame weld found during inspection.,0.5138139978228101,0.25,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+E04,safety,original_heldout,Rear tire has bulge and could burst on road.,0.5505032443900849,0.6,True,urgent,safety_score,True,review_triage_v1
+E05,safety,original_heldout,Battery case has become hot and deformed.,0.619282764779276,0.5,True,urgent,safety_score,True,review_triage_v1
+E06,safety,original_heldout,Wheel comes loose during a spin check.,0.6968534100878534,0.4,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+E07,safety,original_heldout,Rider reports loss of braking on descent.,0.5342978237628432,0.2,True,urgent,safety_score;low_vocabulary_coverage,True,review_triage_v1
+E08,safety,original_heldout,Pedal separates from crank when pushed.,0.6081259665450316,0.5,True,urgent,safety_score,True,review_triage_v1
+E09,routine,original_heldout,Replace worn station logo sticker during scheduled service.,0.29768932657173436,0.42857142857142855,False,priority_review,low_vocabulary_coverage,True,review_triage_v1
+E10,routine,original_heldout,Cosmetic scratches found on otherwise secure basket.,0.26388330650561864,0.75,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+E11,routine,original_heldout,Bicycle needs washing after road spray.,0.33793946389875734,0.4,False,priority_review,low_vocabulary_coverage,True,review_triage_v1
+E12,routine,original_heldout,Faded serial number label should be reprinted.,0.29518346276250595,0.6,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+E13,routine,original_heldout,Frame paint looks dull but no physical damage observed.,0.32324570967435134,0.42857142857142855,False,priority_review,low_vocabulary_coverage,True,review_triage_v1
+E14,routine,original_heldout,Remove residue from advertising decal.,0.3196818711371183,0.75,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+E15,routine,original_heldout,Saddle surface has dirt and requires cleaning.,0.38234786547101934,0.8,False,routine_review,routine_score_and_coverage,True,review_triage_v1
+E16,routine,original_heldout,Replace discolored decorative panel.,0.3674295455530768,0.25,False,priority_review,low_vocabulary_coverage,True,review_triage_v1

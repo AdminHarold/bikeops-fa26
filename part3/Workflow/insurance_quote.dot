@@ -1,0 +1,16 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",fontname="Arial",label="Optional rental insurance: partner quote and policy (proposed)",labelloc=t,fontsize=15];
+ node [shape=box,style="rounded,filled",fillcolor="#eff5fa",fontname="Arial",fontsize=11]; edge [fontname="Arial",fontsize=10];
+ request[shape=oval,label="Rider requests optional rental protection"];
+ consent[label="Show disclosures; obtain consent\nCollect rental dates and eligibility details"];
+ offer[label="Licensed insurer checks eligibility\nReturns quote ID, premium, expiry, terms"];
+ eligible[shape=diamond,label="Valid quote?"];
+ decline[label="Explain denial or request correction\nNo policy issued"];
+ accept[shape=diamond,label="Accept current quote\nand disclosures?"];
+ payment[label="Insurer authorizes premium payment\nSubmit accepted quote with idempotency key"];
+ issued[shape=diamond,label="Binding confirmed\nby insurer?"];
+ pending[label="Pending / failed; reconcile with insurer\nDo not display active cover"];
+ policy[label="Insurer issues policy ID and documents\nPortal displays confirmation and effective dates"];
+ end[shape=oval,label="End / normal rental workflow"];
+ request->consent->offer->eligible;eligible->decline[label="No"];decline->end;eligible->accept[label="Yes"];accept->end[label="No"];accept->payment[label="Yes"];payment->issued;issued->pending[label="No"];pending->end;issued->policy[label="Yes"];policy->end;
+}

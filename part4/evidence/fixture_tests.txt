@@ -1,0 +1,19 @@
+test_01_baseline_replay (tests.test_workflow.Tests.test_01_baseline_replay) ... ok
+test_02_idempotency_and_collision (tests.test_workflow.Tests.test_02_idempotency_and_collision) ... ok
+test_03_invalid_input (tests.test_workflow.Tests.test_03_invalid_input) ... ok
+test_04_review_training_rescore (tests.test_workflow.Tests.test_04_review_training_rescore) ... ok
+test_05_review_replay (tests.test_workflow.Tests.test_05_review_replay) ... ok
+test_06_reject_candidate (tests.test_workflow.Tests.test_06_reject_candidate) ... ok
+test_07_atomic_ingest_failure (tests.test_workflow.Tests.test_07_atomic_ingest_failure) ... ok
+test_08_atomic_promotion_failure (tests.test_workflow.Tests.test_08_atomic_promotion_failure) ... ok
+test_09_leakage_duplicate_conflict (tests.test_workflow.Tests.test_09_leakage_duplicate_conflict) ... ok
+test_10_hash_checks (tests.test_workflow.Tests.test_10_hash_checks) ... ok
+test_11_api_contract (tests.test_workflow.Tests.test_11_api_contract) ... ok
+test_12_concurrent_retry (tests.test_workflow.Tests.test_12_concurrent_retry) ... ok
+test_13_queue_bound_and_model_hash (tests.test_workflow.Tests.test_13_queue_bound_and_model_hash) ... ok
+test_14_revert_conflicting_labels (tests.test_workflow.Tests.test_14_revert_conflicting_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.939s
+
+OK

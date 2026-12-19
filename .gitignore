@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.dump
+*.db
+*.sqlite*
+*.log
+~$*.docx
+part4/evidence/postgres-*/
+part4/evidence/latest_postgres.txt
+Submission/

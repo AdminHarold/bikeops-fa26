@@ -1,0 +1,75 @@
+{
+  "policy_version": "review_triage_v1",
+  "model_version": "maintenance_tfidf_lr_v1",
+  "model_sha256": "d5b3161ca1922165367effc8ba460a08bd9ea241e4cbfd09a2614a6d8f2f60cc",
+  "source_sha256": "0d96cc96bfc527833f564cfc0cd51dd2cd9bbccdd6217d96167276770af34292",
+  "cloud_model_sha256": "80770ab38b5718f477843b201cb2b148b9c4d55b67d81614e4d1ef3fa6f332bf",
+  "cloud_artifact_local_replay_matches": true,
+  "challenge_sha256": "c1ca2890a9331213a6877d53f788200c42a4f6e99b721ac7d6c480d61c6484bc",
+  "training_fixture_sha256": "7a434d557b0b5418fe77e5862c825cc6ea63576c69b7fc9c6def12b6751e2c81",
+  "sklearn": "1.8.0",
+  "thresholds": {
+    "urgent_score": 0.5,
+    "borderline_score": 0.4,
+    "min_coverage": 0.5
+  },
+  "challenge": {
+    "known_cases": 20,
+    "safety_cases": 10,
+    "routine_cases": 10,
+    "unknown_cases": 4,
+    "baseline": {
+      "tp": 8,
+      "fp": 1,
+      "fn": 2,
+      "tn": 9,
+      "priority_count": 9,
+      "safety_recall": 0.8,
+      "routine_escalation_rate": 0.1
+    },
+    "review_gate": {
+      "tp": 9,
+      "fp": 5,
+      "fn": 1,
+      "tn": 5,
+      "priority_count": 14,
+      "safety_recall": 0.9,
+      "routine_escalation_rate": 0.5
+    },
+    "unknown_prioritized": 4,
+    "unknown_baseline_flagged": 2
+  },
+  "original_heldout": {
+    "known_cases": 16,
+    "safety_cases": 8,
+    "routine_cases": 8,
+    "unknown_cases": 0,
+    "baseline": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "tn": 8,
+      "priority_count": 8,
+      "safety_recall": 1.0,
+      "routine_escalation_rate": 0.0
+    },
+    "review_gate": {
+      "tp": 8,
+      "fp": 4,
+      "fn": 0,
+      "tn": 4,
+      "priority_count": 12,
+      "safety_recall": 1.0,
+      "routine_escalation_rate": 0.5
+    },
+    "unknown_prioritized": 0,
+    "unknown_baseline_flagged": 0
+  },
+  "attachment_601": {
+    "safety_score": 0.705965646146158,
+    "word_coverage": 0.8571428571428571,
+    "priority": "urgent",
+    "reason": "safety_score",
+    "review_required": true
+  }
+}

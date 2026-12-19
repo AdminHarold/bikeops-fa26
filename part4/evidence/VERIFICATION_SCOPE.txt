@@ -1,0 +1,7 @@
+Verification performed before packaging
+- Prior final submission archives: Part 1 SUBMIT, Part 2 FINAL, Part 3 v3; selected final implementations copied into separate directories.
+- Part IV specification: all pages extracted with supplied PDF password. Course archive: 64 PDFs successfully text-extracted, with the alternate password for the 2025 sample. Relevant programming, physical design, transaction, security, governance and architecture materials consulted.
+- Three fixture test passes: 14 application tests passed. Separate actual FastAPI in-process workflow verified intake, retry, independent review, scheduled training and pending rescore. The latest complete results are retained in fixture_tests.txt and fixture_api/.
+- Python modules compiled and shell script parsed; ORM queue query compiled for the PostgreSQL dialect. Inherited data lake audit found both real public sources and the synthetic attachment.
+- Preliminary report rendered and visually reviewed. It deliberately distinguishes SQLite fixture tests from actual PostgreSQL evidence.
+- PostgreSQL, Docker, browser navigation to the application, and GitHub publication were unavailable in the preparation environment. No PostgreSQL timing, screenshot, cloud run, remote repository URL or backup test result was fabricated. RUN_PART4.sh performs the actual integration and captures its evidence on the target computer.

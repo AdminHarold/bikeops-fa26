@@ -1,0 +1,25 @@
+case_id,label,scenario,text
+C01,safety,unfamiliar_terms,Hydraulic fluid escaped from the caliper and stopping force vanished.
+C02,safety,mixed_signal,The basket has scratches but the brake does not work.
+C03,safety,negation,The technician cannot confirm that the wheel is secure.
+C04,safety,unfamiliar_terms,Spokes separated from the hub on the way downhill.
+C05,safety,short_note,Steering stuck.
+C06,safety,mixed_signal,Clean paint but a split appeared in the fork.
+C07,safety,unfamiliar_terms,The throttle engages without rider input.
+C08,safety,spelling,Frnt brek fails under load.
+C09,safety,negation,Rear tire is not holding pressure.
+C10,safety,mixed_signal,Replace basket sticker after fixing a loose axle.
+C11,routine,ordinary,Clean dirt from the basket and frame.
+C12,routine,ordinary,Replace faded advertising sticker on the panel.
+C13,routine,negation,Brake works normally; only the decal is peeling.
+C14,routine,unfamiliar_terms,Remove adhesive residue from the decorative housing.
+C15,routine,short_note,Wash fenders.
+C16,routine,mixed_signal,Minor scratches on the basket; no loose parts found.
+C17,routine,ordinary,Reprint the old station barcode label.
+C18,routine,unfamiliar_terms,Polish discolored anodized trim.
+C19,routine,negation,No damage to the frame; clean paint marks.
+C20,routine,spelling,Replace faded stiker on basket.
+C21,unknown,missing_detail,Something feels wrong.
+C22,unknown,missing_detail,Check again tomorrow.
+C23,unknown,empty_input,
+C24,unknown,ambiguous,Customer says it is different from yesterday.

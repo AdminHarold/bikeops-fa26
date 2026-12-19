@@ -1,0 +1,190 @@
+<svg width="711" height="710" viewBox="0 0 533.25 532.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="translate(12.546786261910823,453.27842241712716) scale(0.5808697240891948)">
+<title>BikeShareER</title>
+<polygon fill="white" stroke="none" points="-21.6,21.6 -21.6,-665.56 896.42,-665.56 896.42,21.6 -21.6,21.6"/>
+<!-- Rider -->
+<g id="node1" class="node">
+<title>Station</title>
+<polygon fill="none" stroke="black" points="124.53,-323.96 6.68,-323.96 6.68,-203 124.53,-203 124.53,-323.96"/>
+<text text-anchor="middle" x="65.6" y="-303.98" font-family="Helvetica,sans-Serif" font-size="15.00">Station</text>
+<text text-anchor="middle" x="65.6" y="-285.98" font-family="Helvetica,sans-Serif" font-size="15.00">station_id (ID)</text>
+<text text-anchor="middle" x="65.6" y="-267.98" font-family="Helvetica,sans-Serif" font-size="15.00">display_name</text>
+<text text-anchor="middle" x="65.6" y="-249.98" font-family="Helvetica,sans-Serif" font-size="15.00">latitude</text>
+<text text-anchor="middle" x="65.6" y="-231.98" font-family="Helvetica,sans-Serif" font-size="15.00">longitude</text>
+<text text-anchor="middle" x="65.6" y="-213.98" font-family="Helvetica,sans-Serif" font-size="15.00">status</text>
+</g>
+<!-- Subscription -->
+<g id="node4" class="node">
+<title>ExternalStationReference</title>
+<polygon fill="none" stroke="black" points="482.66,-606.96 287.25,-606.96 287.25,-504 482.66,-504 482.66,-606.96"/>
+<text text-anchor="middle" x="384.96" y="-586.98" font-family="Helvetica,sans-Serif" font-size="15.00">ExternalStationReference</text>
+<text text-anchor="middle" x="384.96" y="-568.98" font-family="Helvetica,sans-Serif" font-size="15.00">reference_id (ID)</text>
+<text text-anchor="middle" x="384.96" y="-550.98" font-family="Helvetica,sans-Serif" font-size="15.00">external_station_code</text>
+<text text-anchor="middle" x="384.96" y="-532.98" font-family="Helvetica,sans-Serif" font-size="15.00">valid_from</text>
+<text text-anchor="middle" x="384.96" y="-514.98" font-family="Helvetica,sans-Serif" font-size="15.00">valid_to [optional]</text>
+</g>
+<!-- Rider&#45;&#45;Subscription -->
+<g id="edge3" class="edge">
+<title>Station--ExternalStationReference</title>
+<path fill="none" stroke="black" d="M124.89,-298.97C178.35,-331.51 249.25,-374.68 249.25,-374.68 249.25,-374.68 287.25,-478.48 287.25,-478.48 287.25,-478.48 301.42,-489.76 318.92,-503.69"/>
+<text text-anchor="middle" x="209.23" y="-392.68" font-family="Helvetica,sans-Serif" font-size="12.00">represented by</text>
+<text text-anchor="middle" x="209.23" y="-378.28" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- Ride -->
+<g id="node7" class="node">
+<title>DemandAssessment</title>
+<polygon fill="none" stroke="black" points="470.16,-233.96 299.75,-233.96 299.75,-95 470.16,-95 470.16,-233.96"/>
+<text text-anchor="middle" x="384.96" y="-213.98" font-family="Helvetica,sans-Serif" font-size="15.00">DemandAssessment</text>
+<text text-anchor="middle" x="384.96" y="-195.98" font-family="Helvetica,sans-Serif" font-size="15.00">assessment_id (ID)</text>
+<text text-anchor="middle" x="384.96" y="-177.98" font-family="Helvetica,sans-Serif" font-size="15.00">assessment_day</text>
+<text text-anchor="middle" x="384.96" y="-159.98" font-family="Helvetica,sans-Serif" font-size="15.00">observed_departures</text>
+<text text-anchor="middle" x="384.96" y="-141.98" font-family="Helvetica,sans-Serif" font-size="15.00">observed_arrivals</text>
+<text text-anchor="middle" x="384.96" y="-123.98" font-family="Helvetica,sans-Serif" font-size="15.00">method_version</text>
+<text text-anchor="middle" x="384.96" y="-105.98" font-family="Helvetica,sans-Serif" font-size="15.00">reviewed_at [optional]</text>
+</g>
+<!-- Rider&#45;&#45;Ride -->
+<g id="edge8" class="edge">
+<title>Station--DemandAssessment</title>
+<path fill="none" stroke="black" d="M124.8,-242.61C147.95,-234.3 169.2,-226.68 169.2,-226.68 169.2,-226.68 239.29,-206.38 299.39,-188.97"/>
+<text text-anchor="middle" x="209.23" y="-244.68" font-family="Helvetica,sans-Serif" font-size="12.00">evaluated by</text>
+<text text-anchor="middle" x="209.23" y="-230.28" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- MembershipPlan -->
+<g id="node2" class="node">
+<title>ExternalDataset</title>
+<polygon fill="none" stroke="black" points="131.2,-514.96 0,-514.96 0,-394 131.2,-394 131.2,-514.96"/>
+<text text-anchor="middle" x="65.6" y="-494.98" font-family="Helvetica,sans-Serif" font-size="15.00">ExternalDataset</text>
+<text text-anchor="middle" x="65.6" y="-476.98" font-family="Helvetica,sans-Serif" font-size="15.00">dataset_id (ID)</text>
+<text text-anchor="middle" x="65.6" y="-458.98" font-family="Helvetica,sans-Serif" font-size="15.00">provider</text>
+<text text-anchor="middle" x="65.6" y="-440.98" font-family="Helvetica,sans-Serif" font-size="15.00">dataset_name</text>
+<text text-anchor="middle" x="65.6" y="-422.98" font-family="Helvetica,sans-Serif" font-size="15.00">source_url</text>
+<text text-anchor="middle" x="65.6" y="-404.98" font-family="Helvetica,sans-Serif" font-size="15.00">usage_notes</text>
+</g>
+<!-- MembershipPlan&#45;&#45;Subscription -->
+<g id="node3" class="node">
+<title>IngestionBatch</title>
+<polygon fill="none" stroke="black" points="446.82,-453.96 323.1,-453.96 323.1,-315 446.82,-315 446.82,-453.96"/>
+<text text-anchor="middle" x="384.96" y="-433.98" font-family="Helvetica,sans-Serif" font-size="15.00">IngestionBatch</text>
+<text text-anchor="middle" x="384.96" y="-415.98" font-family="Helvetica,sans-Serif" font-size="15.00">batch_id (ID)</text>
+<text text-anchor="middle" x="384.96" y="-397.98" font-family="Helvetica,sans-Serif" font-size="15.00">collected_at</text>
+<text text-anchor="middle" x="384.96" y="-379.98" font-family="Helvetica,sans-Serif" font-size="15.00">range_start</text>
+<text text-anchor="middle" x="384.96" y="-361.98" font-family="Helvetica,sans-Serif" font-size="15.00">range_end</text>
+<text text-anchor="middle" x="384.96" y="-343.98" font-family="Helvetica,sans-Serif" font-size="15.00">checksum</text>
+<text text-anchor="middle" x="384.96" y="-325.98" font-family="Helvetica,sans-Serif" font-size="15.00">status</text>
+</g>
+<!-- Station -->
+<g id="edge1" class="edge">
+<title>ExternalDataset--IngestionBatch</title>
+<path fill="none" stroke="black" d="M131.59,-440.15C187.62,-427.79 267.94,-410.07 322.83,-397.96"/>
+<text text-anchor="middle" x="209.23" y="-449.84" font-family="Helvetica,sans-Serif" font-size="12.00">collected as</text>
+<text text-anchor="middle" x="209.23" y="-435.44" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- Dock -->
+<g id="edge2" class="edge">
+<title>ExternalDataset--ExternalStationReference</title>
+<path fill="none" stroke="black" d="M131.59,-475.16C176.29,-489.39 236.44,-508.53 286.81,-524.56"/>
+<text text-anchor="middle" x="209.23" y="-529.03" font-family="Helvetica,sans-Serif" font-size="12.00">defines ids for</text>
+<text text-anchor="middle" x="209.23" y="-514.63" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- Station&#45;&#45;Dock -->
+<g id="node5" class="node">
+<title>PublicTripObservation</title>
+<polygon fill="none" stroke="black" points="848.12,-643.96 676.08,-643.96 676.08,-505 848.12,-505 848.12,-643.96"/>
+<text text-anchor="middle" x="762.1" y="-623.98" font-family="Helvetica,sans-Serif" font-size="15.00">PublicTripObservation</text>
+<text text-anchor="middle" x="762.1" y="-605.98" font-family="Helvetica,sans-Serif" font-size="15.00">observation_id (ID)</text>
+<text text-anchor="middle" x="762.1" y="-587.98" font-family="Helvetica,sans-Serif" font-size="15.00">external_ride_id</text>
+<text text-anchor="middle" x="762.1" y="-569.98" font-family="Helvetica,sans-Serif" font-size="15.00">raw_start_code</text>
+<text text-anchor="middle" x="762.1" y="-551.98" font-family="Helvetica,sans-Serif" font-size="15.00">raw_end_code</text>
+<text text-anchor="middle" x="762.1" y="-533.98" font-family="Helvetica,sans-Serif" font-size="15.00">started_at</text>
+<text text-anchor="middle" x="762.1" y="-515.98" font-family="Helvetica,sans-Serif" font-size="15.00">ended_at</text>
+</g>
+<!-- Bicycle -->
+<g id="edge4" class="edge">
+<title>IngestionBatch--PublicTripObservation</title>
+<path fill="none" stroke="black" d="M447.07,-415.43C509.25,-446.92 606.14,-496 675.85,-531.3"/>
+<text text-anchor="middle" x="566.02" y="-514.5" font-family="Helvetica,sans-Serif" font-size="12.00">contains trips</text>
+<text text-anchor="middle" x="566.02" y="-500.1" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- Dock&#45;&#45;Bicycle -->
+<g id="node6" class="node">
+<title>WeatherObservation</title>
+<polygon fill="none" stroke="black" points="843.12,-454.96 681.08,-454.96 681.08,-316 843.12,-316 843.12,-454.96"/>
+<text text-anchor="middle" x="762.1" y="-434.98" font-family="Helvetica,sans-Serif" font-size="15.00">WeatherObservation</text>
+<text text-anchor="middle" x="762.1" y="-416.98" font-family="Helvetica,sans-Serif" font-size="15.00">weather_id (ID)</text>
+<text text-anchor="middle" x="762.1" y="-398.98" font-family="Helvetica,sans-Serif" font-size="15.00">observation_date</text>
+<text text-anchor="middle" x="762.1" y="-380.98" font-family="Helvetica,sans-Serif" font-size="15.00">weather_site</text>
+<text text-anchor="middle" x="762.1" y="-362.98" font-family="Helvetica,sans-Serif" font-size="15.00">precipitation</text>
+<text text-anchor="middle" x="762.1" y="-344.98" font-family="Helvetica,sans-Serif" font-size="15.00">mean_temperature</text>
+<text text-anchor="middle" x="762.1" y="-326.98" font-family="Helvetica,sans-Serif" font-size="15.00">units</text>
+</g>
+<!-- Dock&#45;&#45;Ride -->
+<g id="edge5" class="edge">
+<title>IngestionBatch--WeatherObservation</title>
+<path fill="none" stroke="black" d="M447.01,-382.3C482.65,-381.03 520.66,-379.68 520.66,-379.68 520.66,-379.68 611.39,-379.68 611.39,-379.68 611.39,-379.68 645.39,-381 680.98,-382.38"/>
+<text text-anchor="middle" x="566.02" y="-397.68" font-family="Helvetica,sans-Serif" font-size="12.00">contains weather</text>
+<text text-anchor="middle" x="566.02" y="-383.28" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- Dock&#45;&#45;Ride -->
+<g id="node8" class="node">
+<title>AssessmentEvidence</title>
+<polygon fill="none" stroke="black" points="846.04,-262.96 678.16,-262.96 678.16,-178 846.04,-178 846.04,-262.96"/>
+<text text-anchor="middle" x="762.1" y="-242.98" font-family="Helvetica,sans-Serif" font-size="15.00">AssessmentEvidence</text>
+<text text-anchor="middle" x="762.1" y="-224.98" font-family="Helvetica,sans-Serif" font-size="15.00">evidence_id (ID)</text>
+<text text-anchor="middle" x="762.1" y="-206.98" font-family="Helvetica,sans-Serif" font-size="15.00">contribution_role</text>
+<text text-anchor="middle" x="762.1" y="-188.98" font-family="Helvetica,sans-Serif" font-size="15.00">transformation_note</text>
+</g>
+<!-- Bicycle&#45;&#45;Ride -->
+<g id="edge10" class="edge">
+<title>IngestionBatch--AssessmentEvidence</title>
+<path fill="none" stroke="black" d="M447.07,-357.77C509.87,-330.31 608.08,-287.37 677.94,-256.84"/>
+<text text-anchor="middle" x="566.02" y="-339.99" font-family="Helvetica,sans-Serif" font-size="12.00">cited by</text>
+<text text-anchor="middle" x="566.02" y="-325.59" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- MaintenanceTicket -->
+<g id="edge6" class="edge">
+<title>ExternalStationReference--PublicTripObservation</title>
+<path fill="none" stroke="black" d="M483.14,-577.12C504.38,-581.85 520.66,-585.48 520.66,-585.48 520.66,-585.48 611.39,-585.48 611.39,-585.48 611.39,-585.48 642.13,-583.22 675.75,-580.75"/>
+<text text-anchor="middle" x="566.02" y="-603.48" font-family="Helvetica,sans-Serif" font-size="12.00">maps origin</text>
+<text text-anchor="middle" x="566.02" y="-589.08" font-family="Helvetica,sans-Serif" font-size="12.00">(0..1 : 0..*)</text>
+</g>
+<!-- Bicycle&#45;&#45;MaintenanceTicket -->
+<g id="edge7" class="edge">
+<title>ExternalStationReference--PublicTripObservation</title>
+<path fill="none" stroke="black" d="M483.14,-547.69C504.38,-545.99 520.66,-544.68 520.66,-544.68 520.66,-544.68 611.39,-544.68 611.39,-544.68 611.39,-544.68 642.13,-550.8 675.75,-557.49"/>
+<text text-anchor="middle" x="566.02" y="-562.68" font-family="Helvetica,sans-Serif" font-size="12.00">maps destination</text>
+<text text-anchor="middle" x="566.02" y="-548.28" font-family="Helvetica,sans-Serif" font-size="12.00">(0..1 : 0..*)</text>
+</g>
+<!-- Payment -->
+<g id="edge9" class="edge">
+<title>DemandAssessment--AssessmentEvidence</title>
+<path fill="none" stroke="black" d="M470.62,-177.12C532.53,-186.36 616.11,-198.84 677.72,-208.03"/>
+<text text-anchor="middle" x="566.02" y="-215.5" font-family="Helvetica,sans-Serif" font-size="12.00">substantiated by</text>
+<text text-anchor="middle" x="566.02" y="-201.1" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- Ride&#45;&#45;Payment -->
+<g id="node9" class="node">
+<title>RebalancingRecommendation</title>
+<polygon fill="none" stroke="black" points="874.82,-120.96 649.39,-120.96 649.39,0 874.82,0 874.82,-120.96"/>
+<text text-anchor="middle" x="762.1" y="-100.98" font-family="Helvetica,sans-Serif" font-size="15.00">RebalancingRecommendation</text>
+<text text-anchor="middle" x="762.1" y="-82.98" font-family="Helvetica,sans-Serif" font-size="15.00">recommendation_id (ID)</text>
+<text text-anchor="middle" x="762.1" y="-64.98" font-family="Helvetica,sans-Serif" font-size="15.00">suggested_bike_count</text>
+<text text-anchor="middle" x="762.1" y="-46.98" font-family="Helvetica,sans-Serif" font-size="15.00">rationale</text>
+<text text-anchor="middle" x="762.1" y="-28.98" font-family="Helvetica,sans-Serif" font-size="15.00">created_at</text>
+<text text-anchor="middle" x="762.1" y="-10.98" font-family="Helvetica,sans-Serif" font-size="15.00">review_status</text>
+</g>
+<!-- Payment&#45;&#45;Payment -->
+<g id="edge11" class="edge">
+<title>DemandAssessment--RebalancingRecommendation</title>
+<path fill="none" stroke="black" d="M470.62,-141.01C523.34,-126.39 591.79,-107.42 649,-91.56"/>
+<text text-anchor="middle" x="566.02" y="-142.85" font-family="Helvetica,sans-Serif" font-size="12.00">surplus basis</text>
+<text text-anchor="middle" x="566.02" y="-128.45" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+<!-- Technician -->
+<g id="edge12" class="edge">
+<title>DemandAssessment--RebalancingRecommendation</title>
+<path fill="none" stroke="black" d="M470.5,-100.59C497.57,-80.13 520.66,-62.68 520.66,-62.68 520.66,-62.68 586.3,-62.08 648.98,-61.51"/>
+<text text-anchor="middle" x="566.02" y="-80.68" font-family="Helvetica,sans-Serif" font-size="12.00">shortage basis</text>
+<text text-anchor="middle" x="566.02" y="-66.28" font-family="Helvetica,sans-Serif" font-size="12.00">(1 : 0..*)</text>
+</g>
+</g>
+</svg>
